@@ -1,0 +1,38 @@
+[
+  { "nombre": "Torpedo Imperial", 
+    "precio": 32000,
+    "imagen": "img/mate1.png"
+    },
+  { "nombre": "Mates Imperiales", 
+    "precio": 37000,
+    "imagen": "img/mate2.PNG"
+    },
+  { "nombre": "Mates Imperiales", 
+    "precio": 42000,
+    "imagen": "img/mate4.PNG"
+},
+  { "nombre": "Termos", 
+  "precio": 20000,
+  "imagen": "img/termo1.jpg" 
+},
+{ "nombre": "Termos", 
+  "precio": 25000,
+  "imagen": "img/termo2.jpg" 
+},
+{ "nombre": "Termos", 
+  "precio": 25000,
+  "imagen": "img/termo3.jpg" 
+},
+{ "nombre": "Bombillas de Alpaca", 
+  "precio": 12500,
+  "imagen": "img/bombillas1.jpeg" 
+},
+{ "nombre": "Bombillas de Alpaca", 
+  "precio": 12500,
+  "imagen": "img/bombillas2.png" 
+},
+{ "nombre": "Matera", 
+  "precio": 21000,
+  "imagen": "img/matera.PNG" 
+}
+]
